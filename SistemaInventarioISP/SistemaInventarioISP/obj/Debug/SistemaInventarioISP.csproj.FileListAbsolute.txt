@@ -1,0 +1,99 @@
+c:\users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe.config
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csprojResolveAssemblyReference.cache
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Form1.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarHerramientas.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarProductos.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormCategoria.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarProductos.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarRecepcion.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarTrabajadores.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarUsuarios.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormPrincipal.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormProductos.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRecepcion.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormSeleccionarTrabajador.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormTrabajadores.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormUsuarios.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Properties.Resources.resources
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csproj.GenerateResource.Cache
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\documents\visual studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\Documents\Visual Studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarAsignacionProducto.resources
+C:\Users\reynaldo\Documents\Visual Studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormHerramientas.resources
+C:\Users\reynaldo\Documents\Visual Studio 2015\Projects\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRol.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe.config
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csprojResolveAssemblyReference.cache
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Form1.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarHerramientas.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarProductos.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormCategoria.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarAsignacionProducto.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarProductos.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarRecepcion.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarTrabajadores.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarUsuarios.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormPrincipal.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormProductos.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRecepcion.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormTrabajadores.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormUsuarios.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Properties.Resources.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csproj.GenerateResource.Cache
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\MySqlConnector.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Buffers.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Memory.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\MySqlConnector.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Buffers.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Memory.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRegistrosAsignacion.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormMostrarHerramientasPrest.resources
+C:\Users\reynaldo\Documents\ExperimentoLectorBarras\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarPrestHerramienta.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe.config
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.exe
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\SistemaInventarioISP.pdb
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\MySqlConnector.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Buffers.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Memory.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\MySqlConnector.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Buffers.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Memory.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csprojResolveAssemblyReference.cache
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Form1.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarHerramientas.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormAsignarProductos.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormCategoria.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarAsignacionProducto.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarPrestHerramienta.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarProductos.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarRecepcion.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarTrabajadores.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormEditarUsuarios.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormMostrarHerramientasPrest.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormPrincipal.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormProductos.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRecepcion.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormRegistrosAsignacion.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormTrabajadores.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.FormUsuarios.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.Properties.Resources.resources
+C:\Users\reynaldo\Documents\experimentoBarras2\SistemaInventarioISP\SistemaInventarioISP\obj\Debug\SistemaInventarioISP.csproj.GenerateResource.Cache
